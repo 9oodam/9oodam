@@ -1,21 +1,24 @@
-# Next.js template
+# Hi, I'm 9oodam
 
-This is a Next.js template with shadcn/ui.
+## About Me
 
-## Adding components
+- Freelance developer building across Web2 and Web3
+- Interested in smart contracts, DApp development, and blockchain infrastructure
+- Enjoy building experimental products through hackathons
 
-To add components to your app, run the following command:
+## What I Work With
 
-```bash
-npx shadcn@latest add button
-```
+**Web3**  
+Solidity · Move · Ethers.js · Sui SDK · Smart Contracts
 
-This will place the ui components in the `components` directory.
+**Frontend**  
+TypeScript · Next.js · React · Tailwind CSS
 
-## Using components
+**Backend**  
+NestJS · Flask · Node.js · Express · RESTful API · JWT · WebSocket · Webhook
 
-To use the components in your app, import them as follows:
+**Infrastructure**  
+AWS EC2 · S3 · CloudFront · Fargate · GCP · Linux Server Deployment
 
-```tsx
-import { Button } from "@/components/ui/button";
-```
+**Database**  
+PostgreSQL · MySQL
